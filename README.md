@@ -3,7 +3,7 @@
 ## I'm a Student, Boy and learning how to Code
 
 - 🌱 I’m currently learning everything 🤣
-- 🥅 2024 Goals: Contribute more to Open Source projects and become succesful Clothing Brand Owner
+- 🥅 2027 Goals: Contribute more to Open Source projects and become succesful Clothing Brand Owner
 - ⚡ Fun fact: I love to work with Electornics and Robotics
 
 
